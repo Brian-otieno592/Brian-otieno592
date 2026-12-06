@@ -67,6 +67,7 @@ Linux · Bash · SQL · Wireshark · Suricata · Splunk · Google Security Opera
 
 **Programming & Automation**  
 Python (variables, loops, functions, regex, file parsing, log automation)
+
 ---------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Certifications ##
