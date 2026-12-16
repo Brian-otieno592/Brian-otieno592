@@ -15,7 +15,7 @@
 ![SIEM](https://img.shields.io/badge/SIEM-0EA5E9?style=flat)
 ![IDS](https://img.shields.io/badge/IDS%20%2F%20Suricata-6366F1?style=flat)
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat&logo=wireshark&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Python](https://img.shields.io/badge/Python-x2-3776AB?style=flat&logo=python&logoColor=white)
 ![Google Cybersecurity](https://img.shields.io/badge/Google%20Cybersecurity-7%2F8%20Complete-4285F4?style=flat&logo=google&logoColor=white)
 
 Computer scientist interested in the fundamentals of computation — how it is represented, executed, moved, scheduled, and optimized. Background in cybersecurity, experienced in python programming. Focused on building systems that are both rigorously understood and inherently secure.
