@@ -90,8 +90,7 @@ Linux · Bash · SQL · Wireshark · Suricata · Splunk · Google Security Opera
 - Stanford Algorithms Specialization — planned
 - Nand2Tetris — planned
 
-**Cybersecurity**
-- Google Cybersecurity Professional Certificate — complete (8/8)
+
 
 
 
